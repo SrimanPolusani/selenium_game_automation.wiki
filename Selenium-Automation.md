@@ -5,7 +5,7 @@ This Selenium project automates a game called as cookie monster. The program is 
 * Frameworks & Modules: Selenium 4
 * Programming Language: Python 3
 
-# Code 
+# Code
 ```Python
 # ----------------------Automating a game using Selenium----------------------
 
